@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+h1, h2 ,h2 {
+    color: #333;
+}
+
+p {
+    color: #70747a;
+}
+
+/* navbar */
+.navbar-container {
+    width: 100%;
+    height: 80px;
+    background-color: #232a31;
+    padding: 0 2rem;
+}
+
+nav {
+    position: relative;    
+}
+
+.navbar-container .logo {
+    width: 55px;
+    margin-top: 15px;
+}
+
+.navbar-items {
+    position: absolute;
+    right: 0;
+    height: 80px;
+    line-height: 80px;
+    margin: 0;
+    display: inline-block;
+}
+
+.navbar-items li {    
+    display: inline-block;
+    text-transform: uppercase;
+    margin-left: 1.5rem;
+}
+
+.navbar-items a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.navbar-items a:hover{
+    color: #38adca;
+}
+
+.default-btn {
+    display: inline-block;
+    padding: 0px 20px;
+    background-color: #38adca;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.default-btn:hover {
+    background-color: #004381;
+    color: #fff;
+}
+
+/* main banner */
+.main-banner {
+    width: 100%;
+    margin-top: 6px;
+    height: 50vh;
+    background-image: url('../img/chicago-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-banner h1, .main-banner h2, .main-banner h3 {
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+/* services */
+.services-container {
+padding: 5rem 0;
+}
+
+.services-container ul {
+    display: flex;
+    text-align: center;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 3rem;
+}
+
+.services-container li, p {
+    flex: 1 1 200px;
+    text-decoration: none;
+    list-style: none;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: -75px;
+}
+
+.fas {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #38adca;
+}
+
+.services-container p {
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.pricing-container {
+    justify-items: center;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.pricing-container p {
+    padding-bottom: 4rem;
+}
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding-bottom: 3rem;
+    margin-top: 20px;
+}
+
+.pricing-card {
+    background-color: #f4f4f4;
+    padding: 4rem;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+    margin-inline: 5rem;
+    margin-top: 2rem;
+}
+
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    text-transform: capitalize;
+}
+
+.pricing-card a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #38adca;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.pricing-card .plan-name {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.pricing-card .price {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #38adca;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    font-size: 18px;
+    margin: 0 auto -50px;
+    margin-bottom: 20px;
+    line-height: 120px;
+    position: absolute;
+    top: -40px;
+    right: -40px;
+}
+
+/* search domain */
+.searchdomain-container {
+    background-color: #232a31;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.searchdomain-container h2 {
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.searchdomain-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.searchdomain-form input[type="text"] {
+    width: 60%;
+    padding: 18px 20px;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.searchdomain-form button {
+    padding: 18px 28px;
+    font-size: 18px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #38adca, #2f9bb6);
+    color: #fff;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.searchdomain-form button:hover {
+    background: linear-gradient(135deg, #2f9bb6, #2588a3);
+}
+
+/* CONTACT FORM */
+
+.contact-container {
+    padding: 6rem 0 4rem 0;
+    text-align: center;
+}
+
+.contact-container h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.contact-container p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+/* Wrapper do form */
+.contact-container form {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Inputs e textarea */
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao clicar */
+.contact-container input:focus,
+.contact-container textarea:focus {
+    border-color: #38adca;
+    box-shadow: 0 0 0 3px rgba(56, 173, 202, 0.15);
+}
+
+/* Textarea altura melhor */
+.contact-container textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Botão */
+.contact-form button {
+    width: 100%;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #38adca, #2f9bb6);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: linear-gradient(135deg, #2f9bb6, #2588a3);
+    transform: translateY(-2px);
+}
+
+/* footer */
+.footer {
+    background-color: #232a31;
+    color: #fff;
+    text-align: center;
+    height: 50px;
+}
+
+/* responsive */
+@media (max-width: 1100px) {
+    .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        margin: 1rem 0;
+    }
+}     
+
+@media (max-width: 768px) {
+    .navbar-items {
+        display: none;
+    }
+
+    .main-banner h1 {
+        font-size: 28px;
+    }
+
+    .main-banner h2 {
+        font-size: 16px;
+    }
+
+    .main-banner h3 {
+        font-size: 12px;
+    }
+    
+    .services-container ul {
+        flex-direction: column;
+    }
+
+    .services-container li {
+        margin-bottom: 1rem;
+    }
+
+    .pricing-cards {
+        margin-top: 2rem;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        margin: 1rem 0;
+    }
+
+    .footer {
+        height: auto;
+        padding: 1rem 0;
+        background-color: #232a31;
+        color: #fff;
+        text-align: center;
+        height: 30px;
+    }
+}
